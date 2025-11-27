@@ -1,9 +1,9 @@
 main:
-    li a1, 1
+    li a1, 3
     nop
     nop
     nop
-    li a2, 2
+    li a2, 4
     nop
     nop
     nop
@@ -11,11 +11,11 @@ main:
     nop
     nop
     nop
-    addi a0, a0, 1
+    addi a0, a0, 1  # a0 = 8
     nop
     nop
     nop
-    unimp      # end marker
+    unimp           # end marker
     nop
     nop
     nop
